@@ -1,0 +1,32 @@
+Date,Category,Description,Amount,Type
+2024-01-15,Food,Grocery shopping,85.50,Expense
+2024-01-16,Transportation,Gas,45.00,Expense
+2024-01-18,Entertainment,Movie tickets,24.00,Expense
+2024-01-20,Food,Restaurant dinner,67.80,Expense
+2024-01-22,Utilities,Electricity bill,120.00,Expense
+2024-01-25,Income,Salary,2500.00,Income
+2024-01-28,Food,Coffee shop,12.50,Expense
+2024-01-30,Shopping,Clothes,150.00,Expense
+2024-02-02,Transportation,Bus pass,75.00,Expense
+2024-02-05,Food,Grocery shopping,92.30,Expense
+2024-02-08,Entertainment,Concert tickets,80.00,Expense
+2024-02-10,Utilities,Internet bill,65.00,Expense
+2024-02-12,Food,Lunch out,18.75,Expense
+2024-02-15,Health,Pharmacy,35.50,Expense
+2024-02-18,Food,Grocery shopping,88.90,Expense
+2024-02-20,Transportation,Uber ride,22.50,Expense
+2024-02-25,Income,Salary,2500.00,Income
+2024-02-28,Shopping,Books,45.00,Expense
+2024-03-01,Food,Grocery shopping,95.20,Expense
+2024-03-03,Entertainment,Streaming service,15.99,Expense
+2024-03-05,Transportation,Gas,48.75,Expense
+2024-03-08,Food,Restaurant dinner,72.50,Expense
+2024-03-10,Utilities,Phone bill,55.00,Expense
+2024-03-12,Health,Doctor visit,150.00,Expense
+2024-03-15,Food,Coffee shop,14.25,Expense
+2024-03-18,Shopping,Home supplies,85.60,Expense
+2024-03-20,Food,Grocery shopping,89.45,Expense
+2024-03-22,Entertainment,Gaming subscription,19.99,Expense
+2024-03-25,Income,Salary,2500.00,Income
+2024-03-28,Transportation,Car maintenance,200.00,Expense
+2024-03-30,Food,Takeout dinner,28.50,Expense
